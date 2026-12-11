@@ -1,0 +1,76 @@
+/* Formulaire d'annonce (espace propriétaire) : complète compte.css avec les jetons v2 (crème, encre, rouge #D6002E).
+   La page est « nuit », le formulaire est un îlot crème (.formc, data-theme="jour"). */
+.az-cpt .ann{display:flex;flex-direction:column;gap:20px;scroll-margin-top:96px;max-width:900px}
+.az-cpt .ann-etapes{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.az-cpt .ann-etapes button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(250,248,243,.22);background:transparent;color:#CFC8BA;font:700 14px var(--font-sans);cursor:pointer;transition:background 150ms,color 150ms,border-color 150ms}
+.az-cpt .ann-etapes button .n{font-variant-numeric:tabular-nums;opacity:.7}
+.az-cpt .ann-etapes button.vu{color:#FAF8F3;border-color:rgba(250,248,243,.45)}
+.az-cpt .ann-etapes button.on{background:#FAF8F3;color:#141414;border-color:#FAF8F3}
+.az-cpt .ann-etapes button:disabled{opacity:.35;cursor:not-allowed}
+.az-cpt .ann-corps{gap:22px}
+.az-cpt .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.az-cpt .choix-l{display:flex;flex-wrap:wrap;gap:8px}
+.az-cpt .choix{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #DDD6C8;background:#fff;color:#141414;font:600 15px var(--font-sans);cursor:pointer;text-align:left;transition:border-color 150ms,background 150ms}
+.az-cpt .choix:hover{border-color:#141414}
+.az-cpt .choix.on{background:#141414;color:#FAF8F3;border-color:#141414}
+.az-cpt .choix.carte{flex-direction:column;align-items:flex-start;gap:4px;padding:14px;min-height:0}
+.az-cpt .choix.carte .m{font-weight:500;font-size:13px;line-height:1.4}
+.az-cpt .choix.carte.on .m{color:#CFC8BA}
+.az-cpt .ann-num{position:relative;display:block}
+.az-cpt .ann-num .inp{padding-right:72px}
+.az-cpt .ann-suf{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;color:#6B655A;pointer-events:none}
+.az-cpt .ann-depot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:36px 20px;text-align:center;border:2px dashed #DDD6C8;border-radius:12px;background:#fff;transition:border-color 150ms,background 150ms}
+.az-cpt .ann-depot.survol{border-color:#D6002E;background:#FBF3E9}
+.az-cpt .ann-depot .m{margin:0}
+.az-cpt .ann-envoi{margin:0;font-weight:700;color:#D6002E}
+.az-cpt .ann-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.az-cpt .ann-photos li{border:1px solid #DDD6C8;border-radius:10px;overflow:hidden;background:#fff}
+.az-cpt .ann-photos li.princ{border:2px solid #141414}
+.az-cpt .ann-ph{position:relative;aspect-ratio:4/3;background:#ECE7DC;border-radius:8px;overflow:hidden}
+.az-cpt .ann-photos .ann-ph{border-radius:0}
+.az-cpt .ann-ph .pill{position:absolute;left:8px;top:8px;z-index:1}
+.az-cpt .ann-ph-b{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:4px 6px;font-size:13px}
+.az-cpt .ann-ph-b>span{display:flex}
+.az-cpt .ann-ph-b button{min-width:40px;min-height:40px;border:0;background:transparent;color:#141414;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font:700 13px var(--font-sans)}
+.az-cpt .ann-ph-b button:hover{background:#ECE7DC}
+.az-cpt .ann-ph-b button:disabled{opacity:.3;cursor:default}
+.az-cpt .ann-ph-b .rouge{color:#C23B22}
+.az-cpt .ann .msg{margin:0;padding:12px 14px;border-radius:10px;background:#ECE7DC;font-size:14px;line-height:1.5}
+.az-cpt .ann-apercu{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.az-cpt .ann-mini{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.az-cpt .ann-nom{margin:4px 0;font-family:var(--font-display);font-size:40px;line-height:1}
+.az-cpt .ann-prix{margin:16px 0 0;font-family:var(--font-display);font-size:32px;color:#D6002E}
+.az-cpt .ann-prix .m{font-family:var(--font-sans);font-size:14px;color:#6B655A}
+.az-cpt .ann-dl{margin:16px 0 0;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.az-cpt .ann-dl div{display:flex;justify-content:space-between;gap:16px;padding-bottom:6px;border-bottom:1px solid #DDD6C8}
+.az-cpt .ann-dl dt{color:#6B655A}
+.az-cpt .ann-dl dd{margin:0;text-align:right;font-weight:600}
+.az-cpt .ann-large{grid-column:1/-1}
+.az-cpt .ann-nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:20px;border-top:1px solid #DDD6C8}
+.az-cpt .ann-ok{max-width:640px}
+.az-cpt .ann-titre{display:flex;gap:10px;align-items:center;margin:0;font-size:19px;font-weight:700}
+.az-cpt .ann-titre svg{color:#1A7F3C;width:24px;height:24px;flex-shrink:0}
+@media (max-width:760px){
+.az-cpt .g3,.az-cpt .ann-apercu{grid-template-columns:1fr}
+.az-cpt .ann-photos{grid-template-columns:1fr 1fr}
+.az-cpt .ann-nav .btn,.az-cpt .ann-nav .btn-o{flex:1}
+.az-cpt .ann-etapes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.az-cpt .ann-etapes button{white-space:nowrap}
+}
+/* Revenus : bloc « À virer » + demande de versement */
+.az-cpt .rev-virer{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.az-cpt .rev-virer>div{display:flex;flex-direction:column;gap:4px}
+.az-cpt .rev-virer .kick{color:#6B655A}
+.az-cpt .rev-montant{font-family:var(--font-display);font-weight:400;font-size:36px;line-height:1;color:#141414}
+/* Justificatifs */
+.az-cpt .just{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:16px;max-width:900px}
+.az-cpt .just-tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:16px}
+.az-cpt .just-tete p{margin:4px 0 0}
+.az-cpt .just-envoi{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.az-cpt .just-fichiers{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid #DDD6C8;display:flex;flex-direction:column;gap:10px}
+.az-cpt .just-fichiers li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:15px}
+.az-cpt .just-fichiers .lnk{overflow-wrap:anywhere}
+.az-cpt .just-retirer{display:inline-flex;align-items:center;gap:8px}
+.az-cpt .just-retirer .lnk{min-height:40px;border:0;background:transparent;cursor:pointer;font:700 14px var(--font-sans)}
+.az-cpt .lnk.rouge{color:#C23B22}
+.az-cpt .az-ok svg{color:#1A7F3C;vertical-align:-3px}

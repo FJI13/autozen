@@ -1,0 +1,50 @@
+/* Styles communs aux pages intérieures (catalogue, fiche, réservation…), repris des maquettes v2
+   (design/extraits/v2-catalogue-v2/style.css). Chargés par app/(site)/layout.tsx. */
+
+/* champs crème */
+.cream{background:#FAF8F3;color:#141414;border-radius:12px}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fld>small{font-size:12px;font-weight:700;color:#6B655A}
+.inp{min-height:48px;width:100%;border:1px solid #DDD6C8;border-radius:10px;background:#fff;padding:0 12px;font:500 16px var(--font-sans);color:#141414;outline:0;transition:border-color 150ms}
+.inp:focus{border-color:#141414}
+select.inp{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141414' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:36px}
+.btn.full{width:100%}
+.lnk{min-height:44px;padding:0 4px;border:0;background:transparent;font:700 14px var(--font-sans);color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.lnk:hover{color:var(--text-accent)}
+
+/* pastilles */
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:700;background:#fff;color:#141414;border:1px solid #DDD6C8}
+.pill.ink{background:#141414;color:#FAF8F3;border-color:#141414}
+.pill.ok{background:#fff;color:#1A7F3C;border-color:#DDD6C8}
+.pill.dark{background:transparent;color:#FAF8F3;border-color:rgba(250,248,243,.14)}
+
+/* carte véhicule */
+.vc{position:relative;background:#FAF8F3;border:1px solid #DDD6C8;border-radius:12px;overflow:hidden;color:#141414;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:box-shadow 200ms,transform 200ms}
+.vc:hover{box-shadow:0 16px 36px rgba(0,0,0,.45);transform:translateY(-2px)}
+.vc:focus-within{outline:2px solid #FAF8F3;outline-offset:3px}
+.vph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#ECE7DC}
+.vph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vph .pill{position:absolute;top:12px;left:12px;z-index:1}
+.fav{position:absolute;top:6px;right:6px;z-index:2;width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#141414}
+.fav span{width:34px;height:34px;border-radius:999px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
+.fav[aria-pressed="true"]{color:#D6002E}
+.vb{padding:16px;display:flex;flex-direction:column;gap:4px}
+.vt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.vt b{font-size:17px}.vt span{font-size:14px;font-weight:700;display:inline-flex;gap:4px;align-items:center;flex-shrink:0}.vt em{font-style:normal;color:#6B655A;font-weight:400}
+.vt a::after{content:"";position:absolute;inset:0;z-index:1}
+.vm{font-size:14px;color:#6B655A;display:flex;gap:4px;align-items:center}
+.vp{margin-top:8px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.vp b{font-family:var(--font-display);font-weight:400;font-size:30px;line-height:1;color:#141414;transition:color 200ms}.vc:hover .vp b{color:#D6002E}.vp span{font-size:14px;color:#6B655A}
+.vtot{font-size:13px;color:#6B655A;border-top:1px solid #DDD6C8;margin-top:10px;padding-top:10px}.vtot b{color:#141414}
+
+/* panneau qui monte du bas (mobile) */
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(20,20,20,.6);opacity:0;pointer-events:none;transition:opacity 250ms}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:81;max-height:88svh;display:flex;flex-direction:column;background:#FAF8F3;color:#141414;border-radius:20px 20px 0 0;transform:translateY(105%);transition:transform 300ms var(--ease-out);visibility:hidden}
+.sheet.on{transform:none;visibility:visible}
+.sheet .grab{width:40px;height:4px;border-radius:999px;background:#DDD6C8;margin:10px auto 0}
+.sheet .sh{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 8px 20px;border-bottom:1px solid #DDD6C8}
+.sheet .sh b{font-size:18px}
+.sheet .sb{overflow:auto;padding:20px;display:flex;flex-direction:column;gap:20px}
+.sheet .sf{padding:12px 20px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #DDD6C8;display:flex;gap:12px;align-items:center}
+.x{width:44px;height:44px;border:0;background:transparent;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;color:inherit;cursor:pointer}
+.x:hover{background:#ECE7DC}
+

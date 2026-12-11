@@ -1,0 +1,107 @@
+/* Accueil v2 · MOBILE (≤ 900 px), d'après design/v2-accueil-mobile-v1 (outils/extraire-maquette.py).
+   Mêmes éléments que l'ordinateur, réorganisés ; les éléments propres au mobile (#stick, .mob, .swipe,
+   .gstack) sont masqués sur ordinateur. */
+.az-accueil{--u:min(1vw,3.9px)}
+.az-accueil .mob,.az-accueil #stick,.az-accueil .swipe,.az-accueil .gstack{display:none}
+
+@media (max-width:900px){
+  .az-accueil .sec{padding:96px 20px 64px;gap:28px}
+  .az-accueil .head{gap:10px}
+  .az-accueil .h{font-size:calc(var(--u)*14);text-wrap:balance}
+  .az-accueil .h.xl{font-size:calc(var(--u)*22)}
+
+  /* recherche collante */
+  .az-accueil #stick{display:block;position:fixed;left:0;right:0;top:56px;z-index:49;padding:8px 12px;background:#141414;border-bottom:1px solid rgba(250,248,243,.14);transform:translateY(-110%);opacity:0;pointer-events:none;transition:transform .25s var(--ease-out),opacity .25s}
+  .az-accueil #stick.on{transform:none;opacity:1;pointer-events:auto}
+  .az-accueil #stick form{display:flex;gap:6px;padding:4px;background:#FAF8F3;border-radius:10px}
+  .az-accueil #stick .sum{flex:1;min-width:0;min-height:44px;display:flex;align-items:center;gap:8px;padding:0 10px;border:0;background:transparent;color:#141414;font:500 15px var(--font-sans);text-align:left;cursor:pointer}
+  .az-accueil #stick .sum span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .az-accueil #stick .sum svg{color:#6B655A;flex-shrink:0}
+  .az-accueil #stick .btn{min-height:44px;width:44px;padding:0}
+
+  /* S1 · ROULEZ */
+  .az-accueil .stage{height:100svh;min-height:660px}
+  .az-accueil .dsk{display:none}
+  .az-accueil .mob{display:block}
+  .az-accueil .win{align-items:center;justify-content:center;padding:0}
+  .az-accueil .word{font-size:calc(var(--u)*36)}
+  .az-accueil .reste{left:20px;right:20px;top:calc(56px + 7svh);font-size:calc(var(--u)*11.5);line-height:1.1}
+  .az-accueil .search{left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;flex-direction:initial;gap:0}
+  .az-accueil .search label{min-height:58px;padding:6px 12px;border-left:0;border-top:1px solid #DDD6C8}
+  .az-accueil .search label:first-child{grid-column:1/-1;border-top:0}
+  .az-accueil .search label:nth-child(2){border-right:1px solid #DDD6C8}
+  .az-accueil .search label:nth-child(2) svg,.az-accueil .search label:nth-child(3) svg{display:none}
+  .az-accueil .search input,.az-accueil .search select{font-size:16px;min-height:44px}
+  .az-accueil .search .btn{grid-column:1/-1;margin-top:6px;width:100%}
+
+  /* carrousels au doigt (catégories, voitures) */
+  .az-accueil .bands,.az-accueil .cards{position:relative;z-index:3;display:flex;flex-direction:row;height:auto;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 8px;scroll-padding:0 20px;scrollbar-width:none;overscroll-behavior-x:contain}
+  .az-accueil .bands::-webkit-scrollbar,.az-accueil .cards::-webkit-scrollbar{display:none}
+  .az-accueil .bands>*,.az-accueil .cards>*{scroll-snap-align:start;flex:0 0 80%}
+  .az-accueil .swipe{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--text-secondary)}
+  .az-accueil .swipe b{font-family:var(--font-display);font-weight:400;font-size:24px;color:var(--text-primary)}
+
+  /* S2 · cartes de catégorie */
+  .az-accueil .band{height:440px;flex-grow:0}
+  .az-accueil .band .base{filter:brightness(.62)!important}
+  .az-accueil .band .top,.az-accueil .band .name{display:none}
+  .az-accueil .band .info{left:20px;right:20px;bottom:20px;opacity:1;transform:none;display:flex;flex-direction:column;gap:6px}
+  .az-accueil .band .info b{font-size:56px}
+  .az-accueil .band .info>span{font-size:14px}
+
+  /* S3 */
+  .az-accueil .head.row{flex-direction:column;align-items:flex-start}
+  .az-accueil .tw{perspective:none}
+
+  /* S4 · cartes empilées */
+  .az-accueil .pinbox{display:block;height:auto;padding:96px 20px 64px}
+  .az-accueil .pinleft{gap:28px}
+  .az-accueil .steps,.az-accueil .phone{display:none}
+  .az-accueil .gstack{display:flex;flex-direction:column;gap:16px}
+  .az-accueil .g{position:sticky;background:#1F1F1F;border:1px solid rgba(250,248,243,.14);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:16px;transform-origin:50% 0;box-shadow:0 -12px 32px rgba(0,0,0,.35)}
+  .az-accueil .g:nth-child(1){top:132px}.az-accueil .g:nth-child(2){top:146px}.az-accueil .g:nth-child(3){top:160px}
+  .az-accueil .g .hd{display:flex;gap:16px;align-items:center}
+  .az-accueil .g .n{width:48px;height:48px;border-radius:999px;border:2px solid #D6002E;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:28px;color:#FF4D6A;flex-shrink:0}
+  .az-accueil .g .hd b{display:block;font-family:var(--font-display);font-weight:400;font-size:40px;line-height:1}
+  .az-accueil .g .hd p{margin:2px 0 0;font-size:14px;color:#CFC8BA}
+  .az-accueil .g .mini{display:block;position:relative;height:280px;border-radius:22px;border:6px solid #141414;background:#ECE7DC;overflow:hidden;color:#141414;padding:0;max-width:none;flex:none}
+  .az-accueil .g .scr{padding:18px 16px;gap:10px}
+  .az-accueil .g .scr.s3{padding:0}
+  .az-accueil .g .scr .row{font-size:13px;padding:6px 0;gap:8px}
+  .az-accueil .g .scr .tot{font-size:40px}
+
+  /* S5 · titre, carte, villes */
+  .az-accueil #s5 .two,.az-accueil #s8 .two{display:flex;flex-direction:column;align-items:stretch;gap:28px}
+  .az-accueil #s8 .owner{width:100%}
+  .az-accueil #s5 .two>div,.az-accueil #s8 .sim{display:contents}
+  .az-accueil #s5 .map{order:2;max-width:none}
+  .az-accueil #s5 .cities{order:3;margin-top:0}
+  .az-accueil .city .c{font-size:36px}
+
+  /* S6 */
+  .az-accueil .stats{grid-template-columns:1fr 1fr;gap:28px 16px;padding-top:28px}
+  .az-accueil .odo{font-size:calc(var(--u)*18)}
+  .az-accueil .reviews{display:flex;flex-direction:column;gap:12px}
+
+  /* S7 · cartes de Zen en ligne */
+  .az-accueil .chat{min-height:0;padding:18px}
+  .az-accueil .zc{display:flex;flex-direction:column;gap:10px}
+  .az-accueil .zcard{flex-direction:row;min-height:104px}
+  .az-accueil .zcard>div:first-child{width:104px;flex-shrink:0;aspect-ratio:auto!important}
+  .az-accueil .zcard div{padding:10px 12px;min-width:0}
+
+  /* S8 · titre, photo, simulateur */
+  .az-accueil #s8 .owner{order:1;aspect-ratio:4/3}
+  .az-accueil #s8 .simbox{order:2;padding:20px;gap:18px}
+  .az-accueil .gauge{width:100%;max-width:280px}
+  .az-accueil .simbox .btn{align-self:stretch}
+
+  /* S9 + rideau */
+  .az-accueil .final{border-radius:0 0 28px 28px;min-height:78svh}
+  .az-accueil .curtain{height:100svh;margin-top:-28px}
+  .az-accueil .curtain footer{height:100svh;gap:20px;padding:96px 20px 28px}
+  .az-accueil .fcols{grid-template-columns:1fr 1fr;gap:20px 16px}
+  .az-accueil .fcols>img{grid-column:1/-1}
+  .az-accueil .big{font-size:calc(var(--u)*25)}
+  .az-accueil .frow{flex-direction:column;gap:8px}
+}

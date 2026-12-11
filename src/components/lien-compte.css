@@ -1,0 +1,6 @@
+/* Menu du compte (en-tête) */
+.az-compte{position:relative}
+.az-compte-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:220px;padding:8px;border-radius:12px;background:#FAF8F3;color:#141414;box-shadow:0 16px 40px rgba(0,0,0,.4);display:flex;flex-direction:column}
+.az-compte-menu a,.az-compte-menu button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;border-radius:8px;background:transparent;color:#141414;font:600 15px var(--font-sans);text-align:left;cursor:pointer;width:100%}
+.az-compte-menu a:hover,.az-compte-menu button:hover{background:#ECE7DC}
+.az-compte-nom{margin:0;padding:6px 12px 8px;font-size:13px;color:#6B655A;border-bottom:1px solid #DDD6C8;margin-bottom:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

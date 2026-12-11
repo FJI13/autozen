@@ -1,0 +1,58 @@
+.entete {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  height: var(--hauteur-entete);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 0 var(--marge);
+  background: var(--az-encre);
+  border-bottom: 1px solid var(--az-filet-nuit);
+  color: var(--az-creme);
+}
+
+.logo { display: flex; align-items: center; min-height: 44px; }
+.logo img { height: 44px; width: auto; }
+
+.nav { display: flex; gap: 28px; flex: 1; font-size: 15px; font-weight: 500; }
+.nav a { min-height: 44px; display: flex; align-items: center; transition: color var(--duration-fast); }
+.nav a:hover, .nav a.actif { color: var(--az-rouge-nuit); }
+
+.actions { display: flex; gap: 8px; align-items: center; }
+.actions .connexion { color: var(--az-creme); border-color: var(--az-filet-nuit); }
+/* Préfixe .actions : plus fort que la classe globale .btn-o (display: inline-flex) */
+.actions .boutonMenu { display: none; }
+
+.menuMobile {
+  position: fixed;
+  inset: var(--hauteur-entete) 0 auto 0;
+  display: flex;
+  flex-direction: column;
+  padding: 8px var(--marge) 24px;
+  background: var(--az-encre);
+  border-bottom: 1px solid var(--az-filet-nuit);
+  animation: apparition var(--duration-base) var(--ease-out);
+}
+.menuMobile a {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 32px;
+  letter-spacing: .01em;
+  border-bottom: 1px solid var(--az-filet-nuit);
+}
+.menuMobile a.actif { color: var(--az-rouge-nuit); }
+
+@keyframes apparition { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+
+/* Mobile (maquette : logo 34 px, pas de liens, bouton compte en icône) */
+@media (max-width: 900px) {
+  .entete { gap: 12px; justify-content: space-between; padding: 0 12px 0 16px; }
+  .logo img { height: 34px; }
+  .nav { display: none; }
+  .actions .connexion { padding: 0; }
+  .texteConnexion { display: none; }
+  .actions .boutonMenu { display: inline-flex; padding: 0; color: var(--az-creme); border-color: var(--az-filet-nuit); }
+}

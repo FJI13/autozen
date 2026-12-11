@@ -1,0 +1,115 @@
+/* Administration v2 : CSS repris de design/extraits/v2-admin-v1 (règles absentes de compte.css), limité à .az-adm.
+   La page utilise aussi compte.css (.az-cpt : onglets, fenêtres, pastilles). */
+.az-adm{font-size:15px}
+.az-adm .tagadm{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:999px;border:1px solid rgba(250,248,243,.14);font-size:13px;font-weight:700;color:#CFC8BA}
+.az-adm .shell{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:calc(100vh - 64px)}
+.az-adm .snav{position:sticky;top:64px;align-self:start;height:calc(100vh - 64px);padding:20px 16px;border-right:1px solid rgba(250,248,243,.14);display:flex;flex-direction:column;gap:16px;overflow:auto}
+.az-adm .snav .tabs.vert button{min-height:44px;font-size:14px}
+.az-adm .snav .tabs.vert .ind{height:44px}
+.az-adm .snav .who{margin-top:auto;font-size:13px;color:#CFC8BA;line-height:1.5}
+.az-adm .amain{padding:28px 40px 80px;display:flex;flex-direction:column;gap:24px;min-width:0}
+.az-adm .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.az-adm .ahead h1{font-family:var(--font-display);font-weight:400;font-size:52px;line-height:1;margin:0;letter-spacing:.01em}
+.az-adm .ahead .m{margin-top:6px}
+.az-adm .apage{display:none;flex-direction:column;gap:20px;min-width:0}
+.az-adm .apage.on{display:flex}
+.az-adm .kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.az-adm .kpi{background:#1F1F1F;border:1px solid rgba(250,248,243,.14);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.az-adm .kpi small{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#CFC8BA}
+.az-adm .kpi b{font-family:var(--font-display);font-weight:400;font-size:36px;line-height:1;white-space:nowrap}
+.az-adm .kpi b em{font-style:normal;font-size:18px;margin-left:4px;color:#CFC8BA}
+.az-adm .kpi>span{font-size:13px;color:#CFC8BA;line-height:1.4}
+.az-adm .kpi.red b{color:#FF4D6A}
+.az-adm .queues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.az-adm .q{background:#FAF8F3;color:#141414;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.az-adm .qh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.az-adm .qh b{font-size:16px;display:flex;gap:8px;align-items:center}
+.az-adm .qh b i{font-size:20px;color:#6B655A}
+.az-adm .qn{min-width:28px;height:28px;padding:0 8px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;background:#ECE7DC}
+.az-adm .qn.hot{background:#D6002E;color:#fff}
+.az-adm .qi{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #DDD6C8;font-size:14px}
+.az-adm .qi .m{font-size:13px}
+.az-adm .qempty{font-size:14px;color:#6B655A;padding:10px 0;border-top:1px solid #DDD6C8}
+.az-adm .panel{background:#FAF8F3;color:#141414;border-radius:12px;overflow-x:auto}
+.az-adm .panel .m{color:#6B655A}
+.az-adm .ptools{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid #DDD6C8}
+.az-adm .ptools .inp{min-height:40px;width:260px;font-size:14px}
+.az-adm .tbl2{width:100%;border-collapse:collapse;font-size:14px}
+.az-adm .tbl2 th{text-align:left;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#6B655A;padding:10px 12px;border-bottom:1px solid #DDD6C8;white-space:nowrap;background:#FAF8F3}
+.az-adm .tbl2 td{padding:10px 12px;border-bottom:1px solid #DDD6C8;vertical-align:middle}
+.az-adm .tbl2 tr:last-child td{border-bottom:0}
+.az-adm .tbl2 tbody tr{transition:background-color 150ms}
+.az-adm .tbl2 tbody tr:hover{background:#F3EFE6}
+.az-adm .tbl2 .r{text-align:right;white-space:nowrap}
+.az-adm .tbl2 .nw{white-space:nowrap}
+.az-adm .tbl2 small{display:block;color:#6B655A;font-size:12px}
+.az-adm .tbl2 .act{display:flex;gap:6px;justify-content:flex-end;flex-wrap:nowrap}
+.az-adm .tbl2 .act .btn,.az-adm .tbl2 .act .btn-o{min-height:36px;padding:0 12px;font-size:13px}
+.az-adm .tbl2 .btn-o{color:#141414;border-color:#DDD6C8}
+.az-adm .tbl2 .btn-o:hover{background:#ECE7DC;border-color:#141414}
+.az-adm .th{width:64px;height:40px;border-radius:6px;overflow:hidden;position:relative;background:#ECE7DC}
+.az-adm .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.az-adm .pill{height:24px;font-size:12px;padding:0 8px}
+.az-adm .more{display:flex;justify-content:center;padding:12px;border-top:1px solid #DDD6C8}
+.az-adm .more .btn-o{color:#141414;border-color:#DDD6C8}
+.az-adm .sw{appearance:none;width:44px;height:26px;border-radius:999px;background:#DDD6C8;position:relative;cursor:pointer;transition:background-color 150ms;margin:0;vertical-align:middle}
+.az-adm .sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:999px;background:#fff;transition:transform 200ms var(--ease-out)}
+.az-adm .sw:checked{background:#1A7F3C}
+.az-adm .sw:checked::after{transform:translateX(18px)}
+.az-adm .log{list-style:none;margin:0;padding:0}
+.az-adm .log li{display:grid;grid-template-columns:150px 140px minmax(0,1fr);gap:16px;padding:12px 16px;border-bottom:1px solid #DDD6C8;font-size:14px;align-items:baseline}
+.az-adm .log li:last-child{border-bottom:0}
+.az-adm .log time{color:#6B655A;font-size:13px}
+.az-adm .log .by{font-weight:700}
+.az-adm .log li.new{background:#F3EFE6}
+.az-adm .warn{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;background:#ECE7DC;border-radius:10px;padding:10px 12px}
+.az-adm .warn i{color:#B45309;font-size:18px;flex-shrink:0;margin-top:1px}
+.az-adm .dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 16px;font-size:14px}
+.az-adm .dl dt{color:#6B655A}
+.az-adm .dl dd{margin:0}
+.az-adm .chips2{display:flex;gap:8px;flex-wrap:wrap}
+.az-adm .chip2{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #DDD6C8;background:#fff;color:#141414;font:600 14px var(--font-sans);cursor:pointer}
+.az-adm .chip2[aria-pressed="true"]{background:#141414;color:#FAF8F3;border-color:#141414}
+@media (max-width:1200px){.az-adm .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.az-adm .amain{padding:24px 24px 80px}}
+/* Ajouts v2 (lot 7a/7b) : icônes Phosphor (SVG) dans les files, fenêtre « Vérifier le compte », mobile */
+.az-adm .qh b svg{width:20px;height:20px;color:#6B655A}
+.az-adm .qi .btn-o{color:#141414;border-color:#DDD6C8;min-height:40px;flex-shrink:0}
+.az-adm .qi .m{color:#6B655A}
+.az-adm .panel .emp{color:#141414;padding:32px}
+.az-adm .adm-mob{display:none}
+.az-cpt .adm-dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px 16px;margin:0}
+.az-cpt .adm-dl dt{color:#6B655A;font-size:14px}
+.az-cpt .adm-dl dd{margin:0;display:flex;flex-direction:column;gap:8px}
+.az-cpt .adm-piece{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.az-cpt .adm-piece svg{width:18px;height:18px}
+@media (max-width:760px){
+.az-adm .shell{display:block}
+.az-adm .snav{display:none}
+.az-adm .adm-mob{display:block}
+.az-adm .amain{padding:20px 16px 80px}
+.az-adm .kpis,.az-adm .queues{grid-template-columns:1fr}
+.az-adm .ahead h1{font-size:40px}
+.az-adm .qi{flex-wrap:wrap}
+}
+/* Lot 7c : annonces */
+.az-adm .th{position:relative}
+.az-cpt .adm-warn{display:flex;gap:10px;align-items:flex-start;margin:0;padding:12px 14px;border-radius:10px;background:#FBF3E9;color:#7A3E06;font-size:14px;line-height:1.5}
+.az-cpt .adm-warn svg{flex-shrink:0;width:20px;height:20px;color:#B45309}
+.az-adm .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.az-adm .tbl2 .act .btn,.az-adm .tbl2 .act .btn-o{min-height:40px}
+/* Lot 7d : réservations */
+.az-cpt .adm-chk{display:flex;gap:12px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.az-cpt .adm-chk input{width:20px;height:20px;accent-color:#141414;margin:0}
+.az-cpt .adm-rln,.az-cpt .adm-rtot{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #DDD6C8;font-size:15px}
+.az-cpt .adm-rtot{border-bottom:0;font-weight:700}
+.az-cpt .adm-rtot b{font-family:var(--font-display);font-weight:400;font-size:32px;color:#D6002E}
+.az-cpt .sheet .choix-l{display:flex;flex-wrap:wrap;gap:8px}
+.az-cpt .sheet .choix{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #DDD6C8;background:#fff;color:#141414;font:600 15px var(--font-sans);cursor:pointer}
+.az-cpt .sheet .choix.on{background:#141414;color:#FAF8F3;border-color:#141414}
+/* Lot 7e : versements, codes promo, journal */
+.az-adm .adm-code{font-family:var(--font-display);font-weight:400;font-size:24px;letter-spacing:.04em}
+.az-adm .adm-sw{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.az-adm .adm-sw .m{font-size:13px}
+.az-adm .ahead .btn svg{width:18px;height:18px}
+/* Lot 7f : litiges */
+.az-cpt .adm-motif{margin:0;padding:12px 14px;border-radius:10px;background:#ECE7DC;font-size:15px;line-height:1.5}

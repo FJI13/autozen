@@ -1,0 +1,58 @@
+/* Catalogue v2 (design/extraits/v2-catalogue-v2 et v2-catalogue-mobile-v1), limité à .az-cat.
+   Ordinateur > 760 px : filtres en colonne collante ; mobile : barre « Filtres » + panneau du bas. */
+.az-cat .hero{padding:48px 5vw 32px;display:flex;flex-direction:column;gap:24px;position:relative}
+.az-cat .hero .ttl{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.az-cat .m{font-size:14px;color:var(--text-secondary)}
+.az-cat .srch{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:12px;padding:12px;align-items:end}
+.az-cat .srch .btn{min-height:48px}
+.az-cat .erreur{color:#FF4D6A}
+.az-cat .layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:32px;padding:0 5vw 96px;align-items:start;position:relative}
+.az-cat .filters{position:sticky;top:96px;max-height:calc(100vh - 112px);overflow-y:auto;overflow-x:hidden;padding:24px;display:flex;flex-direction:column;gap:24px;scrollbar-width:thin}
+.az-cat .fhd{display:flex;justify-content:space-between;align-items:center}.az-cat .fhd b{font-size:18px}
+.az-cat .fg{display:flex;flex-direction:column;gap:10px;border-top:1px solid #DDD6C8;padding-top:20px}
+.az-cat .fg>b{font-size:14px;display:flex;justify-content:space-between;gap:8px}.az-cat .fg>b span{font-weight:500;color:#6B655A}
+.az-cat .chips{display:flex;flex-wrap:wrap;gap:8px}
+.az-cat .chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #DDD6C8;background:#fff;color:#141414;font:600 14px var(--font-sans);cursor:pointer;transition:background-color 150ms,color 150ms,border-color 150ms}
+.az-cat .chip:hover{border-color:#141414}
+.az-cat .chip[aria-pressed="true"]{background:#141414;color:#FAF8F3;border-color:#141414}
+.az-cat .seg{display:flex;background:#ECE7DC;border-radius:10px;padding:4px;gap:4px}
+.az-cat .seg button{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-height:40px;padding:0 6px;border:0;background:transparent;border-radius:8px;font:600 14px var(--font-sans);color:#141414;cursor:pointer;transition:background-color 150ms,box-shadow 150ms}
+.az-cat .seg button[aria-pressed="true"]{background:#fff;box-shadow:0 2px 6px rgba(20,20,20,.12)}
+.az-cat .tog{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;font-size:15px;cursor:pointer}
+.az-cat .tog input{appearance:none;width:44px;height:26px;border-radius:999px;background:#DDD6C8;position:relative;cursor:pointer;transition:background-color 150ms;flex-shrink:0;margin:0}
+.az-cat .tog input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:999px;background:#fff;transition:transform 200ms var(--ease-out)}
+.az-cat .tog input:checked{background:#141414}.az-cat .tog input:checked::after{transform:translateX(18px)}
+.az-cat .rng{width:100%;accent-color:#D6002E;height:44px;margin:0}
+.az-cat .rhead{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.az-cat .count{font-size:17px;color:#CFC8BA}.az-cat .count b{font-family:var(--font-display);font-weight:400;font-size:40px;line-height:1;color:#FAF8F3;margin-right:6px;display:inline-block;min-width:1ch}
+.az-cat .sort{display:flex;align-items:center;gap:10px;font-size:14px;color:#CFC8BA}.az-cat .sort .inp{width:230px}
+.az-cat .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.az-cat .empty{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:40px;background:#1F1F1F;border:1px solid rgba(250,248,243,.14);border-radius:12px}
+.az-cat .empty svg{color:#CFC8BA}.az-cat .empty p{margin:0;color:#CFC8BA;max-width:460px}
+.az-cat .bar{display:none}
+.az-cat .fbtn{position:relative}.az-cat .fbtn .badge{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#D6002E;color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.az-cat .sheet .filters{position:static;max-height:none;overflow:visible;padding:0;gap:20px;background:transparent}
+.az-cat .sheet .fg:first-child{border-top:0;padding-top:0}
+
+@media (max-width:1100px){
+  .az-cat .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .az-cat .layout{grid-template-columns:260px minmax(0,1fr);gap:24px}
+  .az-cat .srch{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .az-cat .hero{padding:24px 20px 20px;gap:16px}
+  .az-cat .h1{font-size:52px}
+  .az-cat .srch{grid-template-columns:1fr 1fr;padding:8px;gap:8px}
+  .az-cat .srch .fld:first-child,.az-cat .srch .btn{grid-column:1/-1}
+  .az-cat .layout{display:block;padding:0 0 32px}
+  .az-cat .layout>.filters{display:none}
+  .az-cat .bar{position:sticky;top:56px;z-index:20;display:flex;gap:8px;align-items:center;padding:10px 20px;background:#141414;border-bottom:1px solid rgba(250,248,243,.14)}
+  .az-cat .bar .btn-o{color:#FAF8F3;border-color:rgba(250,248,243,.14)}
+  .az-cat .bar .inp{flex:1;min-width:0;min-height:44px}
+  .az-cat .rhead{padding:16px 20px 0;margin-bottom:16px}
+  .az-cat .rhead .sort{display:none}
+  .az-cat .count b{font-size:32px}
+  .az-cat .grid{grid-template-columns:1fr;gap:16px;padding:0 20px}
+  .az-cat .empty{margin:0 20px;padding:28px 20px}
+  .az-cat .chip,.az-cat .seg button{min-height:44px}
+}

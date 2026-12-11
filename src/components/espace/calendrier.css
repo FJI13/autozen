@@ -1,0 +1,38 @@
+/* Calendrier du véhicule (espace propriétaire) : jetons v2, page « nuit », cartes crème. */
+.az-cpt .cal-vehs{display:flex;flex-wrap:wrap;gap:8px}
+.az-cpt .cal-vehs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(250,248,243,.22);color:#CFC8BA;font-weight:700;font-size:14px}
+.az-cpt .cal-vehs a[aria-current="page"]{background:#FAF8F3;color:#141414;border-color:#FAF8F3}
+.az-cpt .cal{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;align-items:start}
+.az-cpt .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.az-cpt .cal-nav p{margin:0;color:#CFC8BA;font-weight:700;text-transform:capitalize}
+.az-cpt .cal-nav .btn-o{min-width:48px;padding:0 14px;color:#FAF8F3;border-color:rgba(250,248,243,.3)}
+.az-cpt .cal-nav .btn-o:disabled{opacity:.3}
+.az-cpt .cal-mois{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.az-cpt .cal-carte{background:#FAF8F3;color:#141414;border-radius:12px;padding:16px}
+.az-cpt .cal-titre{display:block;margin-bottom:10px;text-transform:capitalize;font-size:16px}
+.az-cpt .cal-sem,.az-cpt .cal-grille{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.az-cpt .cal-sem{font-size:12px;font-weight:700;color:#6B655A;margin-bottom:4px}
+.az-cpt .cal-grille button{height:44px;border:0;border-radius:8px;background:transparent;color:#141414;font:600 15px var(--font-sans);font-variant-numeric:tabular-nums;cursor:pointer;transition:background 120ms}
+.az-cpt .cal-grille button:hover:not(:disabled){background:#ECE7DC}
+.az-cpt .cal-grille .loue,.az-cpt .cal-leg .loue{background:#141414;color:#FAF8F3}
+.az-cpt .cal-grille .attente,.az-cpt .cal-leg .attente{background:#F3DFC2;color:#7A3E06}
+.az-cpt .cal-grille .fini{background:#ECE7DC;color:#6B655A}
+.az-cpt .cal-grille .bloque,.az-cpt .cal-leg .bloque{background:repeating-linear-gradient(135deg,#DDD6C8 0 3px,#FAF8F3 3px 8px);color:#141414}
+.az-cpt .cal-grille .passe{opacity:.35;cursor:default}
+.az-cpt .cal-grille .sel,.az-cpt .cal-leg .sel{background:#D6002E !important;color:#fff}
+.az-cpt .cal-grille .auj{outline:2px solid #141414;outline-offset:-2px}
+.az-cpt .cal-leg{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 0;padding:0;list-style:none;font-size:13px;color:#CFC8BA}
+.az-cpt .cal-leg li{display:flex;align-items:center;gap:8px}
+.az-cpt .cal-leg span{width:14px;height:14px;border-radius:4px;border:1px solid rgba(250,248,243,.3)}
+.az-cpt .cal-cote{display:flex;flex-direction:column;gap:16px}
+.az-cpt .cal-cote .formc{padding:20px;gap:12px}
+.az-cpt .cal-cote .formc p{margin:0;line-height:1.5}
+.az-cpt .cal-actions{display:flex;flex-wrap:wrap;gap:8px}
+.az-cpt .cal-liste ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.az-cpt .cal-liste .lnk{color:#FAF8F3;text-align:left;min-height:40px}
+.az-cpt .cal-cote .az-ok svg{color:#1A7F3C;vertical-align:-3px}
+@media (max-width:1100px){.az-cpt .cal{grid-template-columns:1fr}}
+@media (max-width:760px){.az-cpt .cal-mois{grid-template-columns:1fr}.az-cpt .cal-grille button{height:42px}}
+.az-cpt .cal-leg .loue{border-color:#FAF8F3;box-shadow:inset 0 0 0 2px #141414}
+.az-cpt .cal-cote .az-ok,.az-cpt .cal-cote .az-alerte{display:flex;gap:8px;align-items:flex-start;margin:0}
+.az-cpt .cal-cote .az-ok svg{flex-shrink:0;margin-top:2px;vertical-align:baseline}

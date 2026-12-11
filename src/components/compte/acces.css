@@ -1,0 +1,22 @@
+/* Connexion / inscription (îlot crème sur fond nuit, champs des maquettes v2) */
+.az-acces{min-height:calc(100dvh - var(--hauteur-entete));display:grid;place-items:center;padding:48px 20px 96px}
+.az-acces .carte{width:100%;max-width:460px;padding:32px;display:flex;flex-direction:column;gap:20px;box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.az-acces .carte .h2{color:#141414}
+.az-form{display:flex;flex-direction:column;gap:16px}
+.az-deux{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.az-err{font-size:13px;font-weight:700;color:#C23B22}
+.az-aide{font-size:13px;color:#6B655A}
+.az-alerte{margin:0;padding:12px 14px;border-radius:10px;background:#FBEAE6;color:#C23B22;font-size:14px;font-weight:700}
+.az-form .inp[aria-invalid="true"]{border-color:#C23B22}
+@media (max-width:480px){.az-acces .carte{padding:22px}.az-deux{grid-template-columns:1fr}}
+/* Liens dans le texte d'aide : zone tactile de 44 px de haut sans changer l'apparence (test mobile, lot 6) */
+.az-acces .az-aide .lien{display:inline-flex;align-items:center;min-height:44px}
+
+/* Accès au moment de réserver : deux choix (inscription / connexion) */
+.az-acces-choix{display:flex;flex-direction:column;gap:16px}
+.az-seg{display:flex;background:#ECE7DC;border-radius:10px;padding:4px;gap:4px}
+.az-seg button{flex:1;min-height:44px;padding:0 8px;border:0;border-radius:8px;background:transparent;color:#141414;font:700 14px var(--font-sans);cursor:pointer}
+.az-seg button[aria-selected="true"]{background:#fff;box-shadow:0 2px 6px rgba(20,20,20,.12)}
+.az-intro{font-size:14px;line-height:1.5}
+.lienb{border:0;background:transparent;padding:0;font:inherit;color:inherit;cursor:pointer}
+.az-acces .az-aide .lienb{display:inline-flex;align-items:center;min-height:44px}

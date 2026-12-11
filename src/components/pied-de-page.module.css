@@ -1,0 +1,20 @@
+.pied {
+  padding: 48px var(--marge);
+  border-top: 1px solid var(--az-filet-nuit);
+  background: var(--az-encre);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  color: var(--az-sombre-secondaire);
+  font-size: 14px;
+}
+.logo { height: 44px; width: auto; }
+.liens { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.liens a { min-height: 44px; display: inline-flex; align-items: center; }
+.liens a:hover { color: var(--az-rouge-nuit); }
+
+@media (max-width: 760px) {
+  .pied { padding: 32px 20px 48px; flex-direction: column; align-items: flex-start; }
+}
